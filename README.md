@@ -7,6 +7,8 @@ A local-first Progressive Web App for football and general fitness.
 - Edit and delete sessions
 - Six-week fullback foundation plan
 - Exercise library
+- RPG progression: XP, levels, football tiers: Rookie, Academy, Amateur, Semi-Pro, Pro, and World Class, and training-based attributes
+- Daily quests and weekly consistency rewards
 - Weekly activity chart and category statistics
 - Goals and personal-record summaries
 - JSON backup/import and CSV export
@@ -41,3 +43,6 @@ Training entries and goals are stored in IndexedDB in Safari's site storage on t
 - The sample plan is a general starting framework, not medical or injury rehabilitation advice.
 - The weekly plan can be adapted by editing the plan data in `app.js`.
 - No build step, package manager or backend is needed.
+
+## RPG progression
+XP is calculated from logged session duration and effort, plus daily and weekly consistency bonuses. Attributes (strength, stamina, speed, ball control, agility and defending) grow from time logged in relevant training categories. This is a motivational training estimate, not an objective measurement of athletic ability. Editing or deleting a session recalculates XP and attributes from the remaining log.
